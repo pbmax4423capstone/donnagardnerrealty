@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Donna Gardner — Proposal Mockups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy:        #1A2B42;
+  --navy-deep:   #0F1A2B;
+  --cream:       #FAF6EE;
+  --cream-2:     #F4ECDD;
+  --sand:        #E8DFD0;
+  --sand-warm:   #D9CCB5;
+  --gold:        #B8965A;
+  --gold-deep:   #8E7239;
+  --remax-red:   #DC1C2E;
+  --ink:         #1A1A1A;
+  --ink-soft:    #4A4A4A;
+  --ink-muted:   #8A8580;
+  --line:        rgba(26, 43, 66, 0.12);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Inter Tight', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+
+.demo-banner {
+  background: repeating-linear-gradient(45deg, #DC1C2E, #DC1C2E 20px, #B91622 20px, #B91622 40px);
+  color: white;
+  padding: 10px 16px;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-bottom: 2px solid #8B0E1B;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+.hero {
+  background: linear-gradient(135deg, #1A2B42 0%, #0F1A2B 100%);
+  color: var(--cream);
+  padding: 84px 24px 100px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image:
+    radial-gradient(ellipse at 75% 25%, rgba(184, 150, 90, 0.2), transparent 55%),
+    radial-gradient(ellipse at 15% 85%, rgba(220, 28, 46, 0.08), transparent 50%);
+}
+.hero::after {
+  content: '';
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 80px 80px;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+}
+.hero-inner { max-width: 900px; margin: 0 auto; position: relative; z-index: 2; text-align: center; }
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--gold);
+  margin-bottom: 28px;
+}
+.hero-eyebrow .line { width: 36px; height: 1px; background: var(--gold); }
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(42px, 6vw, 68px);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  margin-bottom: 22px;
+}
+.hero h1 em { font-style: italic; color: var(--gold); font-weight: 400; }
+.hero p.lede {
+  font-size: 17px;
+  color: rgba(250, 246, 238, 0.78);
+  max-width: 620px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.main {
+  flex: 1;
+  padding: 0 24px 72px;
+  background: var(--cream);
+  margin-top: -50px;
+  position: relative;
+  z-index: 3;
+}
+.grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+@media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+
+.card {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 38px 32px 32px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: all 0.3s ease;
+}
+.card::before {
+  content: '';
+  position: absolute;
+  top: -1px; left: 0;
+  width: 80px; height: 3px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--sand-warm);
+  box-shadow: 0 24px 48px -20px rgba(26, 43, 66, 0.18);
+}
+.card:hover::before { transform: scaleX(1); }
+.card .card-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px;
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+  margin-bottom: 18px;
+}
+.card h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--navy);
+  margin-bottom: 12px;
+  line-height: 1.15;
+}
+.card h2 em { font-style: italic; color: var(--gold-deep); font-weight: 400; }
+.card p {
+  color: rgba(11, 27, 44, 0.72);
+  font-size: 14.5px;
+  margin-bottom: 22px;
+  flex: 1;
+  line-height: 1.6;
+}
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--navy);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  transition: gap 0.2s, color 0.2s;
+}
+.card-link::after { content: '→'; font-size: 14px; }
+.card:hover .card-link { color: var(--gold-deep); gap: 16px; }
+
+.info {
+  max-width: 900px;
+  margin: 56px auto 0;
+  padding: 36px 38px;
+  background: white;
+  border-left: 3px solid var(--gold);
+  border-top: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.info h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 14px;
+  letter-spacing: -0.01em;
+}
+.info p { color: rgba(11, 27, 44, 0.75); font-size: 14.5px; margin-bottom: 12px; line-height: 1.6; }
+.info p strong { color: var(--navy); }
+.info ul { color: rgba(11, 27, 44, 0.72); font-size: 13.5px; padding-left: 22px; margin-top: 10px; line-height: 1.7; }
+.info li { margin-bottom: 5px; }
+.info code {
+  background: var(--cream-2);
+  padding: 1px 6px;
+  border-radius: 2px;
+  font-family: 'Courier New', monospace;
+  font-size: 12.5px;
+  color: var(--gold-deep);
+}
+.compliance-note {
+  margin-top: 16px;
+  padding: 14px 16px;
+  background: rgba(220, 28, 46, 0.05);
+  border-left: 2px solid var(--remax-red);
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+.compliance-note strong { color: var(--navy); }
+
+footer {
+  background: var(--navy-deep);
+  color: rgba(250, 246, 238, 0.5);
+  padding: 32px 24px;
+  text-align: center;
+  font-size: 12.5px;
+}
+footer strong { color: rgba(250, 246, 238, 0.75); }
+</style>
+</head>
+<body>
+
+<div class="demo-banner">
+  ⚠ Demo mockups · Created for proposal review · Not live sites or accounts
+</div>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">
+      <span class="line"></span>
+      Proposal Package · Mobile, AL Real Estate
+    </div>
+    <h1>Donna Gardner<br><em>example mockups</em></h1>
+    <p class="lede">Four-piece mockup package demonstrating a proposed website, sample listing page, and social media presence for Donna Gardner of RE/MAX Realty Professionals. All numbers, reviews, photos, and unverified personal details are clearly-marked placeholders.</p>
+  </div>
+</section>
+
+<div class="main">
+  <div class="grid">
+
+    <a href="website.html" class="card">
+      <div class="card-num">01 / Agent Website</div>
+      <h2>Main <em>website</em></h2>
+      <p>Full editorial-style real estate website with hero search, agent bio, services grid, neighborhood guides, featured listing, testimonials, contact form, and a working AI scheduling chatbot. RE/MAX brand-compliant footer with Equal Housing Opportunity logo and Alabama license.</p>
+      <span class="card-link">View Website</span>
+    </a>
+
+    <a href="listing.html" class="card">
+      <div class="card-num">02 / Property Listing</div>
+      <h2>Sample <em>listing page</em></h2>
+      <p>Generic invented listing demonstrating the property detail page experience: photo gallery with virtual-staging label, full specs, property facts, features lists, neighborhood map, mortgage estimator, and integrated showing scheduler.</p>
+      <span class="card-link">View Listing</span>
+    </a>
+
+    <a href="social.html" class="card">
+      <div class="card-num">03 / Social Mockups</div>
+      <h2>Social <em>presence</em></h2>
+      <p>Branded mockups of Facebook, Instagram, LinkedIn, and YouTube — with sample posts in Donna's voice covering listings, market updates, neighborhood spotlights, and Coast Guard relocation. Plus a weekly posting cadence calendar.</p>
+      <span class="card-link">View Social</span>
+    </a>
+
+    <a href="website.html#chat-launcher" class="card">
+      <div class="card-num">04 / Try the AI Bot</div>
+      <h2>The AI <em>chat agent</em></h2>
+      <p>A working virtual scheduling assistant. Click here to open the website mockup with the chat widget — try the conversation flow: select your intent, neighborhood, bedrooms, price range, timeline, then book a slot. Fully functional state machine, no backend required.</p>
+      <span class="card-link">Try the Chat Bot</span>
+    </a>
+
+  </div>
+
+  <div class="info">
+    <h3>About these mockups</h3>
+    <p>These are <strong>visual design mockups</strong>, not the live site or live social accounts. They demonstrate proposed look, feel, content strategy, and the working AI scheduling chatbot.</p>
+    <p style="margin-top: 14px;"><strong>What's verified and built in:</strong></p>
+    <ul>
+      <li>Donna's real RE/MAX Realty Professionals affiliation, license #75459, both office addresses</li>
+      <li>Confirmed designations (ABR, CRB, SFR, AHWD, C2EX, State Certified Instructor)</li>
+      <li>RE/MAX brand standards: full office name, "Each Office Independently Owned and Operated"</li>
+      <li>Equal Housing Opportunity logo, REALTOR® mark, MLS IDX disclaimer text</li>
+      <li>Alabama AREC § 34-27-36 advertising compliance (broker name and licensee on every page)</li>
+      <li>Working AI chat widget that gathers intent, qualifies lead, and books an appointment</li>
+      <li>Sample property page with "⚡ Virtually Staged" label per industry best practice</li>
+    </ul>
+    <p style="margin-top: 14px;"><strong>What's a placeholder:</strong></p>
+    <ul>
+      <li>Career sales volume, transaction count, years experience (shown as <code>[##]+</code>)</li>
+      <li>Star rating, review count, and all four testimonial cards (clearly marked, dashed border)</li>
+      <li>Donna's professional headshot (placeholder portrait card)</li>
+      <li>Property photos on the listing page (styled SVG placeholders)</li>
+      <li>Sample listing's address, price, beds/baths, sqft, MLS number (all bracketed)</li>
+      <li>Neighborhood median prices and active-listing counts</li>
+      <li>Email address (currently placeholder; she'll choose her preferred custom-domain email)</li>
+      <li>Year of REALTOR® of the Year award</li>
+      <li>All social media follower counts, post engagement, and view counts</li>
+    </ul>
+
+    <div class="compliance-note">
+      <strong>Note about RE/MAX logos:</strong> The mockups use a brand-compliant text wordmark ("RE/MAX Realty Professionals" in the brand red color) per the 2023 RE/MAX Brand Identity Trademark Guidelines. The official RE/MAX balloon logo will be added to the production site upon broker approval — RE/MAX explicitly prohibits AI-generated rendering of their balloon logo and requires the official CMYK assets to be applied to finished materials.
+    </div>
+  </div>
+</div>
+
+<footer>
+  <strong>Donna Gardner</strong>, Associate Broker · <strong>RE/MAX Realty Professionals</strong> · Alabama License #75459 · Each Office Independently Owned and Operated · Demo mockup package created for proposal review only
+</footer>
+
+</body>
+</html>
